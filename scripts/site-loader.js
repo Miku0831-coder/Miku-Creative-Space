@@ -22,10 +22,13 @@ fetch(page)
   .then(html => {
     document.getElementById('page-content').innerHTML = html;
 
-    // Initialize video players after page content loads
+    // Initialize video players
     if (typeof initializeVideoPlayers === 'function') {
       initializeVideoPlayers();
     }
+
+    // Notify shared scripts that page content is ready
+    document.dispatchEvent(new Event('mikuPageLoaded'));
   });
 
 // Load shared scripts (ONE place)
