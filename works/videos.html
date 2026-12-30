@@ -390,6 +390,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 </script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const slideshow = document.querySelector(".christmas-thumbnail-slideshow");
+
+  if (!slideshow) return;
+
+  const slides = slideshow.querySelectorAll(".christmas-slide");
+
+  if (slides.length < 2) return;
+
+  let currentSlide = 0;
+
+  setInterval(function () {
+    slides[currentSlide].classList.remove("active");
+
+    currentSlide = (currentSlide + 1) % slides.length;
+
+    slides[currentSlide].classList.add("active");
+  }, 5000);
+});
+</script>
   
 </body>
 </html>
