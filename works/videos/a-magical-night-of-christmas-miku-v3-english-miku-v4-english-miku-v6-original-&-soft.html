@@ -74,47 +74,50 @@
 
     <p><strong>© Miku and Mikune | All Rights Reserved</strong></p>
 
-    <!-- VIDEO PLATFORMS -->
-    <h2>🎬 Video Platforms</h2>
-    <div class="links">
+<!-- VIDEO PLATFORMS -->
+<section class="multi-video-player">
 
-      <!-- YOUTUBE EMBED -->
-      <h3 style="margin-top: 30px;">YouTube</h3>
-      <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/ctKyhhMWuIM?si=8l7S8s3gLCNyphkT"
-        title="YouTube video player"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen>
-      </iframe>
+  <h2>🎬 Video Platforms</h2>
 
-      <!-- NICOVIDEO EMBED -->
-      <h3 style="margin-top: 30px;">Nicovideo</h3>
-      <div style="margin-top: 20px;">
-        <script type="application/javascript"
-          src="https://embed.nicovideo.jp/watch/sm47193817/script?w=560&h=315">
-        </script>
-        <noscript>
-          <a href="https://www.nicovideo.jp/watch/sm47193817">
-            A Magical Night of Christmas feat. Hatsune Miku・Miku V3 English、Miku V4 English & Miku V6 ー ミク・ミクネ
-          </a>
-        </noscript>
-      </div>
+  <!-- PLATFORM BUTTONS -->
+  <div class="video-platform-buttons">
 
-      <!-- BILIBILI EMBED -->
-      <h3 style="margin-top: 30px;">Bilibili</h3>
-      <iframe
-        src="https://player.bilibili.com/player.html?bvid=BV1MQUfzpEvh&autoplay=0"
-        width="560"
-        height="315"
-        frameborder="0"
-        allowfullscreen="true">
-      </iframe>
+    <button type="button" data-platform="youtube" class="active">
+      YouTube
+    </button>
 
-    </div>
+    <button type="button" data-platform="niconico">
+      Nicovideo
+    </button>
+
+    <button type="button" data-platform="bilibili">
+      Bilibili
+    </button>
+
+  </div>
+
+  <!-- VIDEO PLAYER -->
+  <div class="video-platform-frame">
+
+    <iframe
+      title="A Magical Night of Christmas — Video Player"
+
+      data-youtube="https://www.youtube.com/embed/ctKyhhMWuIM?si=8l7S8s3gLCNyphkT"
+
+      data-niconico="https://embed.nicovideo.jp/watch/sm47193817"
+
+      data-bilibili="https://player.bilibili.com/player.html?bvid=BV1MQUfzpEvh&amp;autoplay=0"
+
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+
+      referrerpolicy="strict-origin-when-cross-origin"
+
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+</section>
 
     <!-- YOUTUBE MUSIC -->
     <div class="links">
