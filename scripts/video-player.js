@@ -1,40 +1,51 @@
-document.addEventListener("DOMContentLoaded", function () {
+// MIKU CREATIVE SPACE
+// UNIVERSAL VIDEO PLATFORM SWITCHER
 
-  document.querySelectorAll(".multi-video-player").forEach(function (player) {
+function initializeVideoPlayers() {
 
-    const buttons = player.querySelectorAll(".video-platform-buttons button");
-    const iframe = player.querySelector("iframe");
+  document.querySelectorAll('.multi-video-player').forEach(function (player) {
+
+    if (player.dataset.initialized === 'true') return;
+
+    const buttons = player.querySelectorAll('.video-platform-buttons button');
+    const iframe = player.querySelector('.video-platform-frame iframe');
 
     if (!iframe || buttons.length === 0) return;
 
-    function switchPlatform(platform) {
+    player.dataset.initialized = 'true';
 
+    function switchPlatform(platform) {
       const url = iframe.dataset[platform];
 
       if (!url) return;
 
-      iframe.src = url;
+      if (iframe.getAttribute('src') !== url) {
+        iframe.src = url;
+      }
 
       buttons.forEach(function (button) {
-        button.classList.toggle(
-          "active",
-          button.dataset.platform === platform
-        );
+        const active = button.dataset.platform === platform;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
       });
     }
 
     buttons.forEach(function (button) {
-      button.addEventListener("click", function () {
+      button.addEventListener('click', function () {
         switchPlatform(button.dataset.platform);
       });
     });
 
     const initialButton =
-      player.querySelector(".video-platform-buttons button.active") ||
+      player.querySelector('.video-platform-buttons button.active') ||
       buttons[0];
 
     switchPlatform(initialButton.dataset.platform);
-
   });
+}
 
-});
+// Initialize when the script loads
+initializeVideoPlayers();
+
+// Initialize again when the page content is inserted
+document.addEventListener('mikuPageLoaded', initializeVideoPlayers);
