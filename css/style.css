@@ -935,3 +935,27 @@ body.miku-birthday {
   text-align: center;
   margin-top: 12px;
 }
+
+/* CHRISTMAS THUMBNAIL SLIDESHOW */
+
+.christmas-thumbnail-slideshow {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.christmas-thumbnail-slideshow .christmas-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.christmas-thumbnail-slideshow .christmas-slide.active {
+  opacity: 1;
+}
