@@ -13,7 +13,7 @@ fetch('/footer.html')
   });
 
 // Load page content based on URL
-const page = window.location.pathname === '/' 
+const page = window.location.pathname === '/'
   ? '/pages/index.html'
   : '/pages' + window.location.pathname;
 
@@ -21,6 +21,11 @@ fetch(page)
   .then(r => r.text())
   .then(html => {
     document.getElementById('page-content').innerHTML = html;
+
+    // Initialize video players after page content loads
+    if (typeof initializeVideoPlayers === 'function') {
+      initializeVideoPlayers();
+    }
   });
 
 // Load shared scripts (ONE place)
@@ -51,3 +56,14 @@ document.body.appendChild(mikuChristmasScript);
 const mikuWinterScript = document.createElement('script');
 mikuWinterScript.src = '/scripts/miku-winter.js';
 document.body.appendChild(mikuWinterScript);
+
+// Load shared video player script
+const videoPlayerScript = document.createElement('script');
+videoPlayerScript.src = '/scripts/video-player.js';
+document.body.appendChild(videoPlayerScript);
+
+// Load shared video player CSS
+const videoPlayerStyle = document.createElement('link');
+videoPlayerStyle.rel = 'stylesheet';
+videoPlayerStyle.href = '/css/video-player.css';
+document.head.appendChild(videoPlayerStyle);
