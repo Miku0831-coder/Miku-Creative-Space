@@ -959,3 +959,77 @@ body.miku-birthday {
 .christmas-thumbnail-slideshow .christmas-slide.active {
   opacity: 1;
 }
+
+/* CHRISTMAS ILLUSTRATION GALLERY */
+
+.illustration .lightbox {
+  position: fixed;
+  inset: 0;
+}
+
+/* GREEN GALLERY ARROWS */
+
+.gallery-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  z-index: 1001;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  color: #8fd8bd;
+  background: rgba(0, 0, 0, 0.45);
+
+  border: 1px solid rgba(143, 216, 189, 0.5);
+  border-radius: 50%;
+
+  font-size: 28px;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* LEFT ARROW */
+
+.gallery-prev {
+  left: 20px;
+}
+
+/* RIGHT ARROW */
+
+.gallery-next {
+  right: 20px;
+}
+
+/* HOVER EFFECT */
+
+.gallery-arrow:hover {
+  color: #ffffff;
+  background: rgba(143, 216, 189, 0.8);
+  border-color: #8fd8bd;
+  transform: translateY(-50%) scale(1.08);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .gallery-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+  }
+
+  .gallery-prev {
+    left: 8px;
+  }
+
+  .gallery-next {
+    right: 8px;
+  }
+}
