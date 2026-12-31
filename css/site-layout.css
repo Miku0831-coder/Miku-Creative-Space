@@ -2,48 +2,6 @@
    SITE LAYOUT - MIKU CREATIVE SPACE
 ================================== */
 
-html,
-body {
-    margin: 0;
-    height: 100%;
-}
-
-html {
-    overflow: hidden;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-    height: 100dvh;
-    min-height: 0;
-    overflow: hidden;
-}
-
-/* Shared header */
-#site-header {
-    flex: 0 0 auto;
-    position: relative;
-    z-index: 100;
-}
-
-/* Scrollable main content */
-body > main {
-    flex: 1 1 auto;
-    min-height: 0;
-    overflow-y: auto;
-    overflow-x: hidden;
-    overscroll-behavior: contain;
-    -webkit-overflow-scrolling: touch;
-}
-
-/* Shared footer */
-#site-footer {
-    flex: 0 0 auto;
-    position: relative;
-    z-index: 100;
-}
-
 /* ==================================
    COMPACT FOOTER LINKS AND QR CODE
 ================================== */
