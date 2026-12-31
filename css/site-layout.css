@@ -113,3 +113,26 @@
     cursor: pointer;
     text-decoration: none;
 }
+
+/* Enlarged QR code container */
+.qr-modal-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    max-width: 90vw;
+}
+
+/* Downloadable enlarged QR */
+.qr-modal-download {
+    display: block;
+    cursor: pointer;
+}
+
+/* Text beneath enlarged QR */
+.qr-modal-note {
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
