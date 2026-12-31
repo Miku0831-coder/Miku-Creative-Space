@@ -1,4 +1,6 @@
-/* Site layout for Miku Creative Space */
+/* ==================================
+   SITE LAYOUT - MIKU CREATIVE SPACE
+================================== */
 
 html,
 body {
@@ -18,75 +20,32 @@ body {
     overflow: hidden;
 }
 
-#site-header,
-#site-footer {
-    flex: 0 0 auto;
-}
-
-#page-content {
-    flex: 1 1 0;
-    min-height: 0;
-    overflow-y: auto;
-    overflow-x: hidden;
-    -webkit-overflow-scrolling: touch;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-    height: 100dvh;
-}
-
-/* Header stays visible */
+/* Shared header */
 #site-header {
-    flex-shrink: 0;
+    flex: 0 0 auto;
     position: relative;
     z-index: 100;
 }
 
-/* Only page content scrolls */
-#page-content {
+/* Scrollable main content */
+body > main {
     flex: 1 1 auto;
     min-height: 0;
     overflow-y: auto;
     overflow-x: hidden;
     overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
 }
 
-/* Footer stays visible */
+/* Shared footer */
 #site-footer {
-    flex-shrink: 0;
+    flex: 0 0 auto;
     position: relative;
     z-index: 100;
 }
 
-/* Compact footer */
-#site-footer {
-    font-size: 11px;
-}
-
-#site-footer a {
-    font-size: 12px;
-}
-
-#site-footer p {
-    font-size: 11px;
-    margin: 4px 0;
-}
-
-/* Mobile adjustments */
-@media (max-width: 600px) {
-    #site-footer {
-        font-size: 10px;
-    }
-
-    #site-footer a {
-        font-size: 10px;
-    }
-}
-
 /* ==================================
-   COMPACT SHARED FOOTER
+   COMPACT FOOTER LINKS AND QR CODE
 ================================== */
 
 /* Social links and QR container */
@@ -130,8 +89,12 @@ body {
     object-fit: contain;
 }
 
-/* Mobile */
+/* ==================================
+   MOBILE ADJUSTMENTS
+================================== */
+
 @media (max-width: 600px) {
+
     #site-footer .miku-footer-extra {
         padding: 5px 8px;
         gap: 8px;
@@ -145,4 +108,4 @@ body {
         width: 60px;
         height: 60px;
     }
- }
+}
