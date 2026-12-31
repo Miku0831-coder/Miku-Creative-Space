@@ -60,3 +60,80 @@ body {
         font-size: 10px;
     }
 }
+
+/* ==================================
+   COMPACT SHARED FOOTER
+================================== */
+
+/* Social links and QR container */
+#site-footer .miku-footer-extra {
+    padding: 6px 12px;
+    gap: 12px;
+}
+
+/* Social links */
+#site-footer .footer-links {
+    margin: 0;
+    padding: 0;
+    gap: 5px;
+}
+
+#site-footer .footer-links li {
+    font-size: 11px;
+    line-height: 1.3;
+}
+
+#site-footer .footer-links a {
+    font-size: 11px;
+}
+
+/* QR section */
+#site-footer .footer-right h3 {
+    font-size: 13px;
+    margin: 0 0 4px;
+}
+
+#site-footer .qr-title,
+#site-footer .download-note {
+    font-size: 10px;
+    margin: 3px 0;
+}
+
+/* QR image */
+#site-footer .qr-image {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* Copyright section */
+#site-footer .site-footer {
+    padding: 5px 10px;
+}
+
+#site-footer .site-footer p {
+    font-size: 10px;
+    line-height: 1.3;
+    margin: 2px 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    #site-footer .miku-footer-extra {
+        padding: 5px 8px;
+        gap: 8px;
+    }
+
+    #site-footer .footer-links a {
+        font-size: 10px;
+    }
+
+    #site-footer .qr-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    #site-footer .site-footer p {
+        font-size: 9px;
+    }
+}
