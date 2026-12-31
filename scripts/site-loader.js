@@ -76,3 +76,40 @@ const siteLayoutStyle = document.createElement('link');
 siteLayoutStyle.rel = 'stylesheet';
 siteLayoutStyle.href = '/css/site-layout.css';
 document.head.appendChild(siteLayoutStyle);
+
+// QR Code Preview
+
+document.addEventListener('click', function (event) {
+    const modal = document.getElementById('qr-modal');
+
+    if (!modal) return;
+
+    if (event.target.closest('#qr-preview')) {
+        modal.hidden = false;
+    }
+
+    if (
+        event.target.closest('.qr-close') ||
+        event.target === modal
+    ) {
+        modal.hidden = true;
+    }
+});
+
+// Keyboard support
+document.addEventListener('keydown', function (event) {
+    const modal = document.getElementById('qr-modal');
+    if (!modal) return;
+
+    if (event.key === 'Escape') {
+        modal.hidden = true;
+    }
+
+    if (
+        event.target.id === 'qr-preview' &&
+        (event.key === 'Enter' || event.key === ' ')
+    ) {
+        event.preventDefault();
+        modal.hidden = false;
+    }
+});
