@@ -1,0 +1,62 @@
+/* Fixed layout for Miku Creative Space */
+
+html,
+body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+}
+
+/* Header stays visible */
+#site-header {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 100;
+}
+
+/* Only page content scrolls */
+#page-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+}
+
+/* Footer stays visible */
+#site-footer {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 100;
+}
+
+/* Compact footer */
+#site-footer {
+    font-size: 11px;
+}
+
+#site-footer a {
+    font-size: 12px;
+}
+
+#site-footer p {
+    font-size: 11px;
+    margin: 4px 0;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    #site-footer {
+        font-size: 10px;
+    }
+
+    #site-footer a {
+        font-size: 10px;
+    }
+}
