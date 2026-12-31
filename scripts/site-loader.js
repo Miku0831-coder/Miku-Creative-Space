@@ -70,3 +70,9 @@ const videoPlayerStyle = document.createElement('link');
 videoPlayerStyle.rel = 'stylesheet';
 videoPlayerStyle.href = '/css/video-player.css';
 document.head.appendChild(videoPlayerStyle);
+
+// Site layout CSS
+const siteLayoutStyle = document.createElement('link');
+siteLayoutStyle.rel = 'stylesheet';
+siteLayoutStyle.href = '/css/site-layout.css';
+document.head.appendChild(siteLayoutStyle);
