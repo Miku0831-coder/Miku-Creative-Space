@@ -49,11 +49,29 @@
 
 <!-- QR Code Popup -->
 <div id="qr-modal" class="qr-modal" role="dialog" aria-modal="true" aria-label="QR code preview" hidden>
-    <button type="button" class="qr-close" aria-label="Close QR code preview">&times;</button>
 
-    <img
-        src="/images/qrcode_miku-creative-space.png"
-        alt="Enlarged QR code to Miku Creative Space"
-        class="qr-modal-image"
-    >
+    <button type="button" class="qr-close" aria-label="Close QR code preview">
+        &times;
+    </button>
+
+    <div class="qr-modal-content">
+
+        <!-- Click enlarged QR code to download -->
+        <a
+            href="/images/qrcode_miku-creative-space.png"
+            download="qrcode_miku-creative-space.png"
+            class="qr-modal-download"
+            aria-label="Download QR code"
+        >
+            <img
+                src="/images/qrcode_miku-creative-space.png"
+                alt="Enlarged QR code to Miku Creative Space"
+                class="qr-modal-image"
+            >
+        </a>
+
+        <p class="qr-modal-note">Tap to download</p>
+
+    </div>
+
 </div>
