@@ -67,3 +67,49 @@
         height: 60px;
     }
 }
+
+/* QR Code Preview */
+
+#qr-preview {
+    cursor: zoom-in;
+}
+
+.qr-modal[hidden] {
+    display: none;
+}
+
+.qr-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+}
+
+.qr-modal-image {
+    width: min(85vw, 450px);
+    max-height: 85vh;
+    object-fit: contain;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.qr-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.download-note {
+    display: block;
+    cursor: pointer;
+    text-decoration: none;
+}
