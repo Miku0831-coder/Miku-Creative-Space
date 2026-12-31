@@ -20,11 +20,25 @@
         <h3>Miku Creative Space</h3>
         <p class="qr-title">Scan to visit our site</p>
 
-        <a href="/images/qrcode_miku-creative-space.png" download="qrcode_miku-creative-space.png">
-            <img src="/images/qrcode_miku-creative-space.png" alt="QR code to Miku Creative Space" class="qr-image">
-        </a>
+        <!-- Click QR code to enlarge -->
+<img
+    src="/images/qrcode_miku-creative-space.png"
+    alt="QR code to Miku Creative Space"
+    class="qr-image"
+    id="qr-preview"
+    role="button"
+    tabindex="0"
+    aria-label="Enlarge QR code"
+>
 
-        <p class="download-note">Tap to download</p>
+<!-- Click text to download -->
+<a
+    href="/images/qrcode_miku-creative-space.png"
+    download="qrcode_miku-creative-space.png"
+    class="download-note"
+>
+    Tap to download
+</a>
     </div>
 </div>
 
@@ -32,3 +46,14 @@
   <p>Made with creativity, inspiration, and Miku’s light.</p>
   <p>Miku and Mikune © 2026 | All Rights Reserved</p>
 </footer>
+
+<!-- QR Code Popup -->
+<div id="qr-modal" class="qr-modal" role="dialog" aria-modal="true" aria-label="QR code preview" hidden>
+    <button type="button" class="qr-close" aria-label="Close QR code preview">&times;</button>
+
+    <img
+        src="/images/qrcode_miku-creative-space.png"
+        alt="Enlarged QR code to Miku Creative Space"
+        class="qr-modal-image"
+    >
+</div>
